@@ -3,7 +3,7 @@
 # on real hardware — the probe behind TestEgressEnforcement (KRAYT_NETPROBE_IMAGE), and the
 # on-hardware regression for security-review finding #1. Static binary on scratch, run as a
 # numeric non-root uid -> no libc/base-image variables (same shape as ../hardening-probe).
-FROM --platform=$BUILDPLATFORM golang:1.27-alpine@sha256:4c9fe60190a2a3350ddc51de80d0224b8a6698d12bdfc999fee45ea9d6c46dbc AS build
+FROM --platform=$BUILDPLATFORM golang:1.27-alpine@sha256:8a75a689dd0c842764e6df05ff6d8a06fd2c2824f3668352f747bef28e6b39fa AS build
 WORKDIR /src
 COPY go.mod .
 COPY main.go .
